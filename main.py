@@ -14,7 +14,7 @@ client = chromadb.Client(
         chroma_server_host="api.trychroma.com",
         chroma_server_http_port=443,
         chroma_server_ssl_enabled=True,
-        chroma_api_key="CHROMA_API_KEY"
+       chroma_api_key=os.getenv("CHROMA_API_KEY")
     )
 )
 
